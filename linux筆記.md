@@ -23,6 +23,7 @@ linux系統必要分割區有兩個
      內部網路:禹橋接方式相同，若需主機host與兩部虛擬機互通，應選擇此模式
 
 ch3
+
 runlevel0:系統開機
 
 runlevel1:單人模式
@@ -38,6 +39,7 @@ runlevel5:圖形化介面，完整多人使用
 runlevel6:系統重啟
 
 命令提示符號:
+
      [root@mylinux ~]#  (#為最高權限管理者專用符號)
 
      [jack@localhost ~]$  ($為一般使用者)
