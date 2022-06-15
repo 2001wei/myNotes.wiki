@@ -2,8 +2,13 @@ ch1
 ![](https://cdn.discordapp.com/attachments/650950122234052631/986594567052746752/linux.jpg)
 
 ch2
+
 root帳號:擁有系統內一切權限
+
+
 再建立一個用戶帳號，為了安全性設想，需要用到管理者權限再切換成root執行即可
+
+
 ifconfig:虛擬機ip位置
 
 linux系統必要分割區有兩個
